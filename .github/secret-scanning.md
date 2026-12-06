@@ -81,9 +81,12 @@ It failed with `trusted runtime missing; reviewed bootstrap required`, as
 expected while the default branch has no approved runtime. This is bootstrap
 refusal evidence, not a successful detector run or installed merge protection.
 
-The released scanner passed 27 local acceptance tests in disposable repositories,
-including staged partial changes, intermediate commits, merge/tag cases,
-candidate-runtime rejection and fail-closed missing inputs. The staged pilot
-files and complete introduced commit range also passed the real pinned scanner.
+The corrected scanner is pinned in `provenance.json`. Its local acceptance
+checks cover staged partial changes, intermediate commits, merge/tag cases,
+candidate-runtime rejection and fail-closed missing inputs. Independent tests
+of the exported runtime also verify that candidate ignore files cannot suppress
+findings, event branch and lightweight-tag names are scanned, clean events pass,
+and empty pre-push input is a no-op while malformed input is blocked. The staged pilot
+files and complete introduced commit range are checked with the pinned scanner.
 No detector fixtures were uploaded. Actual fork execution and enforced blocking
 of absent, stale or spoofed checks remain unverified.
