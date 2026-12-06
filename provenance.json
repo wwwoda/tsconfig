@@ -1,0 +1,16 @@
+{
+  "distribution": "public-v1",
+  "files": {
+    ".github/secret-scanning/runtime.json": {
+      "sha256": "ad84b8b4ece3a0bdfb9a039c548e1c46d60363e6f1d53a68705070c0d65c082c"
+    },
+    ".github/workflows/secret-scan.yml": {
+      "sha256": "f8930727ab6ab6c545aa2fa1c26c20f19361e3593fedbb84a7d888a6b6d9d6f1"
+    }
+  },
+  "policy_sha256": "27630a96d6c55755cc37620f3933d5cab94b1eb78a726a32e11212972525d76e",
+  "schema": 1,
+  "source": "github.com/wwwoda/shared-workflows",
+  "source_commit": "3295eb7b4c7974a2c5f5e618797bf78343398d65",
+  "source_tree_sha256": "dc8437c6a068513bd45c9701263bca9c991fa1bf6fb9edf71e053356050520f9"
+}
