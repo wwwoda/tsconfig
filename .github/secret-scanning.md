@@ -72,3 +72,18 @@ verify ordinary and documentation-only pull requests, branch and tag pushes,
 and public fork behavior. Record missing, failed, stale and spoofed-check limits
 without treating an untested case as passed. Enable merge-queue support before
 using a merge queue.
+
+## Initial pilot evidence
+
+The initial [push run](https://github.com/wwwoda/tsconfig/actions/runs/47649723483)
+emitted `secret-scan` from GitHub Actions (App ID `15368`) on `ubuntu-24.04`.
+It failed with `trusted runtime missing; reviewed bootstrap required`, as
+expected while the default branch has no approved runtime. This is bootstrap
+refusal evidence, not a successful detector run or installed merge protection.
+
+The released scanner passed 27 local acceptance tests in disposable repositories,
+including staged partial changes, intermediate commits, merge/tag cases,
+candidate-runtime rejection and fail-closed missing inputs. The staged pilot
+files and complete introduced commit range also passed the real pinned scanner.
+No detector fixtures were uploaded. Actual fork execution and enforced blocking
+of absent, stale or spoofed checks remain unverified.
