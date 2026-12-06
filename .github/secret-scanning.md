@@ -86,7 +86,11 @@ checks cover staged partial changes, intermediate commits, merge/tag cases,
 candidate-runtime rejection and fail-closed missing inputs. Independent tests
 of the exported runtime also verify that candidate ignore files cannot suppress
 findings, event branch and lightweight-tag names are scanned, clean events pass,
-and empty pre-push input is a no-op while malformed input is blocked. The staged pilot
+and empty pre-push input is a no-op while malformed input is blocked.
+Historical source merges retain their own commit scope: a proposed-tree
+path-only approval or an earlier blob approval cannot approve them. Local
+PR and merge-group tests check this boundary and explicit commit fingerprints
+using disposable synthetic approvals; none are shipped in the distribution. The staged pilot
 files and complete introduced commit range are checked with the pinned scanner.
 No detector fixtures were uploaded. Actual fork execution and enforced blocking
 of absent, stale or spoofed checks remain unverified.
