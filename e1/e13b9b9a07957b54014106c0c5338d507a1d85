@@ -1,0 +1,23 @@
+.github/secret-scanning.md
+  s_02c9c6e39b82a7::t_33981969f4b7e9 89-93
+.github/secret-scanning/runtime.json
+  s_02c9c6e39b82a7::t_8320632b2b23ff 8
+provenance.json
+  s_02c9c6e39b82a7::t_8320632b2b23ff 5,14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e1e13b9b9a07957b54014106c0c5338d507a1d85",
+  "prompts": {},
+  "sessions": {
+    "s_02c9c6e39b82a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b37-86a7-71c2-9133-9224b65d3ab6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Wolfgang Schaefer <wolfgang@woda.at>"
+    }
+  }
+}
