@@ -1,0 +1,19 @@
+provenance.json
+  s_60007115c74a4a::t_330ae1db679070 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c06e266b2a96543bf7d29ac82affd01eedfe60e6",
+  "prompts": {},
+  "sessions": {
+    "s_60007115c74a4a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "585dd65e-2181-4b82-a27f-57cda738b6bd",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Wolfgang Schaefer <wolfgang@woda.at>"
+    }
+  }
+}
