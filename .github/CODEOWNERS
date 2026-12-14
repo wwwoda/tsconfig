@@ -1,0 +1,4 @@
+# Scanner changes and exceptions require review by Wolfgang or David.
+/.github/ @wolfgangschaefer @davidmondok
+/.gitleaks* @wolfgangschaefer @davidmondok
+/provenance.json @wolfgangschaefer @davidmondok
