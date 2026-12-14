@@ -11,6 +11,6 @@
   "policy_sha256": "27630a96d6c55755cc37620f3933d5cab94b1eb78a726a32e11212972525d76e",
   "schema": 1,
   "source": "github.com/wwwoda/shared-workflows",
-  "source_commit": "3295eb7b4c7974a2c5f5e618797bf78343398d65",
+  "source_commit": "b92192e16c0106466d6260bf2c85585229415190",
   "source_tree_sha256": "dc8437c6a068513bd45c9701263bca9c991fa1bf6fb9edf71e053356050520f9"
 }
